@@ -1,0 +1,188 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #121314;
+    color: #f2f3ee;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+      "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Realistic micro-groove vinyl disc texture */
+.vinyl-grooves {
+  background: repeating-radial-gradient(
+    circle at center,
+    #101113 0px,
+    #101113 2px,
+    #1c1e22 3px,
+    #0c0d0f 4px
+  );
+}
+
+.vinyl-sheen {
+  background: conic-gradient(
+    from 25deg,
+    transparent 0deg,
+    rgba(212, 240, 106, 0.14) 34deg,
+    transparent 74deg,
+    transparent 180deg,
+    rgba(169, 171, 255, 0.14) 218deg,
+    transparent 262deg
+  );
+}
+
+/* Matte editorial charcoal panel (replaces glossy SaaS cards) */
+.glass-panel {
+  background: rgba(19, 20, 22, 0.74);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow: 0 24px 64px -32px rgba(0, 0, 0, 0.85);
+}
+
+.editorial-panel {
+  background: rgba(18, 19, 21, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Tactile 35mm analog film grain overlay */
+.film-grain-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+
+/* Thermal receipt typography & tactile fold creases */
+.font-receipt {
+  font-family: ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Monaco, Consolas,
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", monospace;
+}
+
+.receipt-fold-light {
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.32) 0%,
+      rgba(0, 0, 0, 0) 9%,
+      rgba(0, 0, 0, 0.032) 31%,
+      rgba(255, 255, 255, 0.42) 33.5%,
+      rgba(0, 0, 0, 0) 40%,
+      rgba(0, 0, 0, 0.028) 65%,
+      rgba(255, 255, 255, 0.36) 67.5%,
+      rgba(0, 0, 0, 0) 75%,
+      rgba(0, 0, 0, 0.04) 100%
+    );
+}
+
+.receipt-fold-dark {
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.045) 0%,
+      rgba(0, 0, 0, 0) 10%,
+      rgba(0, 0, 0, 0.24) 31%,
+      rgba(255, 255, 255, 0.055) 33.5%,
+      rgba(0, 0, 0, 0) 40%,
+      rgba(0, 0, 0, 0.2) 65%,
+      rgba(255, 255, 255, 0.045) 67.5%,
+      rgba(0, 0, 0, 0) 76%,
+      rgba(0, 0, 0, 0.28) 100%
+    );
+}
+
+/* Luminous editorial display glows */
+.text-glow-lime {
+  text-shadow: 0 0 26px rgba(212, 240, 106, 0.28);
+}
+
+.text-glow-violet {
+  text-shadow: 0 0 32px rgba(169, 171, 255, 0.42);
+}
+
+.text-glow-ember {
+  text-shadow: 0 0 28px rgba(255, 134, 107, 0.34);
+}
+
+.text-glow-arctic {
+  text-shadow: 0 0 28px rgba(125, 232, 248, 0.34);
+}
+
+/* Gentle breathing drift for soundwave backdrop artwork */
+@keyframes art-breathe {
+  0%, 100% {
+    transform: scale(1.03) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.07) translate3d(0, -10px, 0);
+  }
+}
+
+.animate-art-breathe {
+  animation: art-breathe 18s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Custom sleek charcoal scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #111214;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b2d31;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #42454c;
+}
+
+/* Weightless organic levitation keyframes for HD floating app icons */
+@keyframes float-a {
+  0%, 100% { transform: translate3d(0, 0px, 0) rotate(-3deg); }
+  50% { transform: translate3d(0, -10px, 0) rotate(1deg); }
+}
+
+@keyframes float-b {
+  0%, 100% { transform: translate3d(0, 0px, 0) rotate(3deg); }
+  50% { transform: translate3d(0, -12px, 0) rotate(-1deg); }
+}
+
+@keyframes float-c {
+  0%, 100% { transform: translate3d(0, 0px, 0) rotate(2deg); }
+  50% { transform: translate3d(0, -9px, 0) rotate(-2deg); }
+}
+
+@keyframes float-d {
+  0%, 100% { transform: translate3d(0, 0px, 0) rotate(-2deg); }
+  50% { transform: translate3d(0, -11px, 0) rotate(2deg); }
+}
+
+.animate-float-a {
+  animation: float-a 5.4s ease-in-out infinite;
+}
+.animate-float-b {
+  animation: float-b 6.1s ease-in-out infinite 0.7s;
+}
+.animate-float-c {
+  animation: float-c 5.8s ease-in-out infinite 1.3s;
+}
+.animate-float-d {
+  animation: float-d 6.4s ease-in-out infinite 0.4s;
+}
