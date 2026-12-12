@@ -120,7 +120,7 @@ src/
 
 ## 声明与开源协议
 
-- 作者：**[ISO7](https://github.com/ISO7)**
-- 仓库地址：[github.com/ISO7/omniwrapped-2026](https://github.com/ISO7/omniwrapped-2026)
+- 作者：**[ISO7](https://github.com/Fr77889)**
+- 仓库地址：[github.com/Fr77889/omniwrapped-2026](https://github.com/Fr77889/omniwrapped-2026)
 - 本项目基于 [MIT License](./LICENSE) 开源。
 - 网易云音乐、QQ音乐、Spotify、Apple Music 等平台名称与图标版权归其各自权利人所有，本项目为独立开源工具，与上述平台无任何官方隶属关系。

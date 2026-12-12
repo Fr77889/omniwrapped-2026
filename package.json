@@ -4,13 +4,13 @@
   "private": true,
   "author": {
     "name": "ISO7",
-    "url": "https://github.com/ISO7"
+    "url": "https://github.com/Fr77889"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ISO7/omniwrapped-2026.git"
+    "url": "https://github.com/Fr77889/omniwrapped-2026.git"
   },
-  "homepage": "https://github.com/ISO7/omniwrapped-2026#readme",
+  "homepage": "https://github.com/Fr77889/omniwrapped-2026#readme",
   "scripts": {
     "dev": "next dev --port 3000",
     "build": "next build",

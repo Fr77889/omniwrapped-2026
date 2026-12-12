@@ -478,7 +478,7 @@ export function LandingView() {
           >
             <span>Made by</span>
             <a
-              href="https://github.com/ISO7"
+              href="https://github.com/Fr77889"
               target="_blank"
               rel="noopener noreferrer"
               className={`font-semibold transition ${
@@ -491,7 +491,7 @@ export function LandingView() {
             </a>
             <span aria-hidden="true">·</span>
             <a
-              href="https://github.com/ISO7/omniwrapped-2026"
+              href="https://github.com/Fr77889/omniwrapped-2026"
               target="_blank"
               rel="noopener noreferrer"
               className={`transition ${

@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
   applicationName: "音轨合一 · OmniWrapped 2026",
-  authors: [{ name: "ISO7", url: "https://github.com/ISO7" }],
+  authors: [{ name: "ISO7", url: "https://github.com/Fr77889" }],
   creator: "ISO7",
   icons: {
     icon: [{ url: "/icon-512.png", sizes: "512x512", type: "image/png" }],
