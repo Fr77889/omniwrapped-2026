@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 function getSiteUrl(): URL {
@@ -79,6 +80,7 @@ export default function RootLayout({
     <html lang="zh-CN" className="dark">
       <body className="min-h-screen bg-[#121314] text-[#F2F3EE] selection:bg-[#D4F06A]/30 selection:text-[#D4F06A]">
         {children}
+        <Analytics />
       </body>
     </html>
   );

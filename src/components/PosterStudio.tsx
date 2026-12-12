@@ -1261,6 +1261,20 @@ export function PosterStudio({
             )}
           </button>
         </div>
+
+        <a
+          href="https://github.com/Fr77889/omniwrapped-2026"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={`inline-flex items-center gap-1 text-[11px] transition ${
+            isWinter
+              ? "text-slate-400 hover:text-slate-700"
+              : "text-white/40 hover:text-[#D4F06A]"
+          }`}
+        >
+          <span>开源免费 · 喜欢的话欢迎去 GitHub 点颗 Star</span>
+          <span aria-hidden="true">↗</span>
+        </a>
       </div>
 
       {/* BOARD CUSTOMIZATION MODAL (HIDE / EDIT / ADD CUSTOM TRACKS) */}
