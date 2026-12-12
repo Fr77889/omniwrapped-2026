@@ -10,7 +10,7 @@
     "type": "git",
     "url": "https://github.com/Fr77889/omniwrapped-2026.git"
   },
-  "homepage": "https://github.com/Fr77889/omniwrapped-2026#readme",
+  "homepage": "https://omniwrapped-2026.vercel.app",
   "scripts": {
     "dev": "next dev --port 3000",
     "build": "next build",

@@ -2,7 +2,17 @@
 
 > 合并 **网易云音乐 · QQ音乐 · Spotify · Apple Music** 年度听歌报告，一键生成跨平台年度歌曲 & 歌手 TOP 10 分享海报。
 
+**在线体验（Live Demo）**：[https://omniwrapped-2026.vercel.app](https://omniwrapped-2026.vercel.app)
+
 ![音轨合一 · OmniWrapped 2026](./public/og-cover.jpg)
+
+---
+
+## 五款实体风海报预览
+
+支持 **声波海报 / 合账小票 / 黑胶封底 / 复古磁带 / 登机牌** 5 套实体版式，均提供多套配色、`3:4` 与 `9:16` 比例、自定义署名及「仅展示排名」隐私模式：
+
+![五款实体风海报展示](./docs/poster-styles-showcase.jpg)
 
 ---
 
