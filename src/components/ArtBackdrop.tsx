@@ -11,29 +11,25 @@ interface ArtBackdropProps {
  * and tactile 35mm analog film grain.
  */
 export function ArtBackdrop({ variant = "hero" }: ArtBackdropProps) {
+  const mobileArtSrc = variant === "studio" ? "/art/vortex-acid.jpg" : "/art/ripple-violet.jpg";
+
   return (
     <div className="fixed inset-0 pointer-events-none overflow-hidden z-0 bg-[#121314]">
-      {/* Desktop / wide screen thermal wave plate */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src="/art/hero-wave-wide.jpg"
-        alt=""
-        aria-hidden="true"
-        className={`hidden sm:block w-full h-full object-cover object-top animate-art-breathe select-none ${
-          variant === "studio" ? "opacity-55" : "opacity-85"
-        }`}
-      />
-
-      {/* Mobile portrait acoustic ripple plate (matches tall mobile screens without cropping waves) */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={variant === "studio" ? "/art/vortex-acid.jpg" : "/art/ripple-violet.jpg"}
-        alt=""
-        aria-hidden="true"
-        className={`sm:hidden w-full h-full object-cover object-top animate-art-breathe select-none ${
-          variant === "studio" ? "opacity-55" : "opacity-88"
-        }`}
-      />
+      {/* Single responsive <picture> so mobile never downloads the desktop wide backdrop */}
+      <picture className="block w-full h-full">
+        <source media="(min-width: 640px)" srcSet="/art/hero-wave-wide.jpg" />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={mobileArtSrc}
+          alt=""
+          aria-hidden="true"
+          fetchPriority="high"
+          decoding="async"
+          className={`w-full h-full object-cover object-top animate-art-breathe select-none ${
+            variant === "studio" ? "opacity-55" : "opacity-88 sm:opacity-85"
+          }`}
+        />
+      </picture>
 
       {/* Soft dark readability vignette across center */}
       <div

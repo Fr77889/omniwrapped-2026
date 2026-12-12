@@ -178,6 +178,8 @@ function MiniEditorialPoster() {
         src="/art/vortex-acid.jpg"
         alt=""
         aria-hidden="true"
+        loading="lazy"
+        decoding="async"
         className="absolute inset-0 w-full h-full object-cover object-top pointer-events-none"
       />
       <div
